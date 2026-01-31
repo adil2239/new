@@ -1,0 +1,14 @@
+
+
+body{
+    height: 100%;
+    width: 100vh;
+    background-color:#ffffffb6 ;
+}
+
+h1{
+    position: absolute;
+    background-color: aqua;
+    border-color: red;
+    border-style: dotted;
+} 
